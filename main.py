@@ -1,0 +1,5 @@
+print("Hey are\nhappy to \"see you\"")
+print("hey", 6 , 7 )
+print("hey",6 , 7 , sep="~")
+print("hey", 5 , 8 , sep="~", end="0010\n")
+print("errrrrrrrrrrrrrrrr ")
